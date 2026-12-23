@@ -26,3 +26,5 @@ ZB-GW03 eWeLink Ethernet Zigbee Gateway (ZB-GW03-V1.0, ZB-GW03-V1.2, ZB-GW03-V1.
 ## Flashing Tasmota
 
 Flashing the Espressif ESP32 chip and Tasmota configuration [instructions](https://templates.blakadder.com/ewelink_ZB-GW03).
+
+Firmware automatically built using the GitHub CI pipeline: https://github.com/xsp1989/ZB-GW03-firmware/releases

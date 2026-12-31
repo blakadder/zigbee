@@ -91,7 +91,7 @@ Activate the rule with `Rule1 1` and restart ZBBridge.
 You can run this command in Tasmota console to apply the template and the required rule in a single command:
 
 ```console
-Backlog Template {"NAME":"Sonoff ZHABridge","GPIO":[56,208,0,209,59,58,0,0,0,0,0,0,17],"FLAG":0,"BASE":18,"CMND":"Rule1 on system#boot do TCPStart 8888 endon"} ; Rule1 1; Module 0
+Backlog Template {"NAME":"Sonoff ZHABridge","GPIO":[56,208,0,209,59,58,0,0,0,0,0,0,17],"FLAG":0,"BASE":18}; Module 0; Rule1 ON System#Boot do TCPStart 8888 endon; Rule1 1
 ```
 Restart the ZBBridge.
 
